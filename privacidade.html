@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — InspirAção</title>
+  <meta name="description" content="Política de Privacidade do aplicativo InspirAção: armazenamento offline-first, backup opcional em nuvem, LGPD e direitos do titular.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge" aria-hidden="true">IA</span>
+        <span>InspirAção</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html">Início</a>
+        <a href="./privacidade.html" aria-current="page">Privacidade</a>
+        <a href="./termos.html">Termos e Aviso Médico</a>
+        <a href="./excluir-conta.html">Excluir Conta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">LGPD • Proteção de Dados</span>
+      <h1>Política de Privacidade</h1>
+      <p class="lead">Como o aplicativo <strong>InspirAção</strong> (<code>com.inspiracao.app</code>) coleta, armazena e protege suas informações.</p>
+      <p class="meta">Última atualização: dezembro de 2026</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Uso local sem conta (offline-first)</h2>
+      <p>
+        Por padrão, o InspirAção funciona integralmente sem exigir cadastro ou criação de conta. Seu nome, data de nascimento, perfil respiratório, medicamentos, registros de doses, sintomas, crises, relatórios em PDF e fotos de exames permanecem armazenados localmente apenas no banco de dados do seu aparelho.
+      </p>
+      <p>
+        O aplicativo desativa o backup automático de sistema do Android (<code>android:allowBackup="false"</code>) para evitar o envio silencioso de registros clínicos locais sem o seu consentimento explícito.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Backup opcional na nuvem</h2>
+      <p>
+        O envio de dados para a nuvem ocorre <strong>somente</strong> se você optar por conectar uma conta (como Login com Google) e confirmar o termo de consentimento LGPD dentro do aplicativo.
+      </p>
+      <h3>Dados tratados quando o backup está ativado</h3>
+      <ul>
+        <li><strong>Identificação e conta:</strong> identificador da conta autenticada e endereço de e-mail vinculado.</li>
+        <li><strong>Perfil e rotina respiratória:</strong> nome exibido, data ou ano de nascimento, perfil clínico respiratório, medicamentos cadastrados, prescrições e agendamentos.</li>
+        <li><strong>Registros de saúde e exames:</strong> histórico de doses, sintomas, check-ins, crises, atendimentos, questionário ACT, gerações de relatório e imagens de exames médicos anexadas por você.</li>
+      </ul>
+      <h3>Como os dados são protegidos</h3>
+      <ul>
+        <li>Toda comunicação com os servidores (Supabase, região <code>sa-east-1</code> — São Paulo) utiliza criptografia em trânsito (HTTPS/TLS).</li>
+        <li>Os registros são protegidos por políticas de isolamento por usuário (<em>Row Level Security</em>), garantindo acesso exclusivo à sua sessão autenticada.</li>
+        <li>As fotos de exames são comprimidas localmente, têm metadados EXIF removidos antes do envio e são guardadas em armazenamento privado (<em>bucket</em> não público), acessadas apenas por URLs autenticadas temporárias.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Consentimento para pesquisa e cuidado com menores</h2>
+      <ul>
+        <li><strong>Pesquisa clínica anonimizada (opcional — Art. 11 da LGPD):</strong> durante o termo de consentimento, você pode autorizar ou recusar separadamente o uso anonimizado do perfil respiratório (sem nome, e-mail, fotos ou documentos) para estudos e melhoria do cuidado em asma. Essa opção vem desmarcada por padrão.</li>
+        <li><strong>Menores de idade e cuidadores (Art. 14 da LGPD):</strong> quando o paciente for menor de 12 anos ou gerenciado por um cuidador, a ativação do backup na nuvem exige confirmação explícita do responsável legal.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Permissões do dispositivo</h2>
+      <ul>
+        <li><strong>Câmera (opcional):</strong> usada apenas quando você abre o leitor de código de barras (GTIN) de medicamentos ou fotografa um exame médico.</li>
+        <li><strong>Notificações e alarmes exatos (opcionais):</strong> usados exclusivamente para disparar os lembretes de doses nos horários configurados por você.</li>
+        <li><strong>Internet:</strong> usada apenas para autenticação e sincronização opcional da nuvem.</li>
+      </ul>
+      <p>
+        O InspirAção <strong>não exibe anúncios</strong>, não utiliza rastreadores publicitários, não coleta localização GPS e não vende nem compartilha seus dados com terceiros para fins comerciais ou de marketing.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Retenção, direitos do titular e exclusão</h2>
+      <p>
+        Você mantém controle total sobre seus dados:
+      </p>
+      <ul>
+        <li><strong>Sair da conta:</strong> limpa imediatamente os registros locais e lembretes do aparelho, mantendo o backup na nuvem caso deseje restaurar em outro dispositivo.</li>
+        <li><strong>Exclusão definitiva:</strong> apaga imediatamente e de forma irreversível sua conta de autenticação, todos os registros clínicos sincronizados e todas as fotos de exames armazenadas na nuvem.</li>
+      </ul>
+      <p>
+        Veja o passo a passo completo na página de <a href="./excluir-conta.html">Exclusão de Conta e Dados</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Contato do responsável</h2>
+      <p>
+        Para exercer seus direitos previstos na LGPD (confirmação de tratamento, acesso, correção ou eliminação) ou tirar dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail:
+      </p>
+      <p><strong>E-mail:</strong> <a href="mailto:pedrocostacalazans@gmail.com">pedrocostacalazans@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>InspirAção • Política de Privacidade</span>
+      <div class="footer-links">
+        <a href="./index.html">Início</a>
+        <a href="./termos.html">Termos de Uso</a>
+        <a href="./excluir-conta.html">Excluir Conta</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
